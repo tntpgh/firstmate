@@ -1,7 +1,7 @@
-FM_TEST_BEGIN 2026-11-30T21:18:26Z tests/fm-backend-t3code.test.sh family=backend-dispatch expected_gate_skip=none
-fm-afk-launch: away-posture record archived at /private/var/folders/c5/tt3qy2k11r3gjm1358g7d9xm0000gn/T/fm-backend-t3code-tests.F5qu1e/restart-unknown-completed/home/state/afk-contracts/1796073507.afk-contract
+FM_TEST_BEGIN 2026-12-03T15:54:10Z tests/fm-backend-t3code.test.sh family=backend-dispatch expected_gate_skip=none
+fm-afk-launch: away-posture record archived at /private/var/folders/c5/tt3qy2k11r3gjm1358g7d9xm0000gn/T/fm-backend-t3code-tests.ukKopd/restart-unknown-completed/home/state/afk-contracts/1796313251.afk-contract
 fm-afk-launch: away mode stopped; no daemon terminal was running, .afk cleared, and the posture record archived
-fm-afk-launch: away-posture record archived at /private/var/folders/c5/tt3qy2k11r3gjm1358g7d9xm0000gn/T/fm-backend-t3code-tests.F5qu1e/restart-unknown-failed/home/state/afk-contracts/1796073509.afk-contract
+fm-afk-launch: away-posture record archived at /private/var/folders/c5/tt3qy2k11r3gjm1358g7d9xm0000gn/T/fm-backend-t3code-tests.ukKopd/restart-unknown-failed/home/state/afk-contracts/1796313260.afk-contract
 fm-afk-launch: away mode stopped; no daemon terminal was running, .afk cleared, and the posture record archived
 ok - native restart clears session episode state and re-derives T3 stale warnings once on a fresh clock
 ok - away housekeeping preserves unknown stale rechecks and reports possible wedges until work resumes
@@ -18,7 +18,7 @@ ok - T3 stale watcher: harness=codex status=failed turn=fresh -> dead
 ok - T3 stale watcher: harness=codex status=running turn=hung -> surface
 ok - fm_backend_t3code_runtime_check: a missing credential names the sign-in
 ok - fm_backend_t3code_runtime_check: a 401 names the fresh sign-in
-warning: T3 telemetry at http://127.0.0.1:51076 is on; run the server that hosts Firstmate workers with T3CODE_TELEMETRY_ENABLED=false (docs/t3code-backend.md)
+warning: T3 telemetry at http://127.0.0.1:63403 is on; run the server that hosts Firstmate workers with T3CODE_TELEMETRY_ENABLED=false (docs/t3code-backend.md)
 ok - fm_backend_t3code_runtime_check: the tools/list gate and environment pin refuse control and teardown without a mutation
 ok - fm_backend_t3code_project_ensure: matches by realpath, otherwise creates with the fm- title
 ok - fm_backend_t3code_model_selection: T3's catalog decides driver, model, and effort; overrides keep other options; default handling, instances file
@@ -51,7 +51,7 @@ ok - fm-control.sh backend=t3code: exit refuses before any call (V2 has no sessi
 ok - fm-control.sh relaunch backend=t3code: refused before anything is stopped, by the control plane and by the launch owner
 ok - fm-spawn.sh --backend t3code: leases the slot, launches the thread on it, records metadata, sends the launch brief
 ok - t3code Claude PR-tool clause: dropped only at or past the verified T3 build, kept for older or unreadable servers
-ok - codex-cli 0.172.0: project config retained; shell FM_TASK_ID=t3codextrk2052be5547
+ok - codex-cli 0.172.0: project config retained; shell FM_TASK_ID=t3codextrk20d82e7854
 ok - fm-spawn.sh backend=t3code: compatible tracked Codex config launches, stays out of commits, and survives cleanup
 ok - tracked Codex overlay: edited files survive refusal, interrupted restoration recovers, quoted and dotted policy keys refuse
 ok - fm-spawn.sh --backend t3code codex: refuses to overwrite a project's tracked .codex/config.toml before any mutation
@@ -93,7 +93,7 @@ ok - fm-spawn.sh --backend t3code: a lease the isolation guard rejects is neithe
 ok - fm-teardown.sh backend=t3code: a tracked CLAUDE.local.md stays in the slot
 ok - t3code push wait: a fractional poll interval runs the event wait with its budget in milliseconds
 ok - away housekeeping clears the stale marker it rechecked when two records share an endpoint
-FM_TEST_END 2026-11-30T21:21:43Z tests/fm-backend-t3code.test.sh exit=0 duration_ms=196817 gate_skip=false
-FM_TEST_SUMMARY total=1 failed=0 skipped_gate=0 duration_ms=196868
-FM_TEST_SUMMARY_FAMILY family=backend-dispatch count=1 duration_ms=196817 failed=0
-FM_TEST_SLOWEST rank=1 script=tests/fm-backend-t3code.test.sh duration_ms=196817
+FM_TEST_END 2026-12-03T16:02:37Z tests/fm-backend-t3code.test.sh exit=0 duration_ms=507001 gate_skip=false
+FM_TEST_SUMMARY total=1 failed=0 skipped_gate=0 duration_ms=507220
+FM_TEST_SUMMARY_FAMILY family=backend-dispatch count=1 duration_ms=507001 failed=0
+FM_TEST_SLOWEST rank=1 script=tests/fm-backend-t3code.test.sh duration_ms=507001
